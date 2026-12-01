@@ -18,7 +18,7 @@ import { join } from "node:path";
 const ENTRY =
   "One kilo of pizza. 128 grams of protein. No compromise.\n" +
   "\n" +
-  "The dough: 200g Greek yogurt kneaded into 200g bread flour and one egg — it rolls out like real dough because it is real dough. Spread 120g tomato passata, then 150g part-skim mozzarella, then 150g sliced chicken breast, seared first so it stays juicy. Ten minutes in a home oven at 230°C: the crust turns golden at the edges, the cheese bubbles and pulls, the chicken crisps.\n" +
+  "The dough: 200g Greek yogurt kneaded into 200g bread flour and one egg — it rolls out like real dough, because it is. Spread 120g tomato passata, then 150g part-skim mozzarella, then 150g sliced chicken breast, seared first so it stays juicy. Ten minutes in a home oven at 230°C on a preheated tray: the crust turns golden at the edges, the cheese bubbles and pulls, the chicken crisps.\n" +
   "\n" +
   "A whole kilo, four proper slices, over 30g of protein in every slice. Bake it tonight — your gym bag and your taste buds will finally agree on something.";
 
